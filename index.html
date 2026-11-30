@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy Birthday Surprise 🎂</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Floating Ambient Particles -->
+<!-- Blurry Background Fireworks -->
+  <canvas id="fireworks-canvas"></canvas>
+
+  <div id="bg-hearts"></div>
+
+  <!-- Optional Background Music Toggle -->
+  <audio id="bg-music" loop>
+    <source src="music.mp3" type="audio/mpeg" />
+  </audio>
+  <button id="music-btn" class="music-toggle" title="Toggle Music">🎵</button>
+
+  <!-- Red Theater Curtains Overlay -->
+  <div id="curtain-overlay" class="curtain-overlay hidden">
+    <div class="curtain curtain-left"></div>
+    <div class="curtain curtain-right"></div>
+    <div id="curtain-popup" class="curtain-popup">
+      <p>Your birthday surprise awaits behind the curtains ✨</p>
+      <button id="open-curtains-btn" class="primary-btn">Tap to Open Curtains 🎭</button>
+    </div>
+  </div>
+  <div id="curtain-overlay" class="curtain-overlay hidden">
+    <div class="curtain curtain-left"></div>
+    <div class="curtain curtain-right"></div>
+  </div>
+
+  <!-- STAGE 1: Countdown Landing Page -->
+  <section id="stage-1" class="stage active">
+    <div class="glass-card center-box">
+      <p class="subtitle">Some moments are worth the wait ✨</p>
+      <h1 class="main-title">Counting Down To Your Day</h1>
+
+      <div class="countdown-grid">
+        <div class="time-box"><span id="cd-days">00</span><small>Days</small></div>
+        <div class="time-box"><span id="cd-hours">00</span><small>Hours</small></div>
+        <div class="time-box"><span id="cd-mins">00</span><small>Minutes</small></div>
+        <div class="time-box"><span id="cd-secs">00</span><small>Seconds</small></div>
+      </div>
+
+      <div class="gift-container" id="gift-box">
+        <div class="gift-lid"></div>
+        <div class="gift-body">🎁</div>
+        <div id="floating-heart" class="floating-heart">❤️</div>
+      </div>
+
+      <button id="open-surprise-btn" class="primary-btn">Open your surprise ✨</button>
+    </div>
+  </section>
+
+  <!-- STAGE 2: PIN Lock Screen -->
+  <!-- STAGE 2: Mobile Lock Screen Style PIN -->
+  <section id="stage-2" class="stage">
+    <div class="phone-lockscreen">
+      <div class="phone-status-bar">
+        <span class="carrier">❤️</span>
+        <span class="status-icons">📶 🔋</span>
+      </div>
+
+      <div class="lock-clock-area">
+        <div class="lock-icon">🔒</div>
+        <div id="live-lock-time" class="live-time">12:00</div>
+        <div id="live-lock-date" class="live-date">Sunday, November 29</div>
+      </div>
+
+      <div class="passcode-area">
+        <p class="passcode-label">Enter Passcode</p>
+        <p class="subtitle" id="pin-hint-text">Enter the 4-digit secret code</p>
+
+        <div class="pin-dots" id="pin-dots">
+          <span></span><span></span><span></span><span></span>
+        </div>
+        <p id="pin-error" class="error-msg"></p>
+
+        <div class="ios-keypad">
+          <button class="ios-key" data-val="1"><span>1</span><small>&nbsp;</small></button>
+          <button class="ios-key" data-val="2"><span>2</span><small>ABC</small></button>
+          <button class="ios-key" data-val="3"><span>3</span><small>DEF</small></button>
+          <button class="ios-key" data-val="4"><span>4</span><small>GHI</small></button>
+          <button class="ios-key" data-val="5"><span>5</span><small>JKL</small></button>
+          <button class="ios-key" data-val="6"><span>6</span><small>MNO</small></button>
+          <button class="ios-key" data-val="7"><span>7</span><small>PQRS</small></button>
+          <button class="ios-key" data-val="8"><span>8</span><small>TUV</small></button>
+          <button class="ios-key" data-val="9"><span>9</span><small>WXYZ</small></button>
+          <button class="ios-key text-key" id="pin-clear">Clear</button>
+          <button class="ios-key" data-val="0"><span>0</span><small>+</small></button>
+          <button class="ios-key text-key" id="pin-del">⌫</button>
+        </div>
+      </div>
+
+      <div class="phone-home-bar"></div>
+    </div>
+  </section>
+
+<!-- STAGE 2.5: Special Intro Screen (After Curtains Open) -->
+  <section id="stage-intro" class="stage">
+    <div class="special-intro-box">
+      <div class="teddy-circle">🐻</div>
+      <h2 class="special-intro-title">There's something special I want to tell you...</h2>
+      <p class="special-intro-sub">that's why I made something special for you...</p>
+      <button id="intro-continue-btn" class="gold-outline-btn">Continue ✨</button>
+    </div>
+  </section>
+
+ <!-- STAGE 3: Interactive Birthday Cake -->
+  <section id="stage-3" class="stage">
+    <div class="glass-card center-box">
+      <h1 class="script-title">Happy Birthday <span id="gf-name-display">Cutiepiee</span> 🎂</h1>
+      <p class="better-since">The World Has Been Better Since ❤️</p>
+
+      <div class="life-stats-grid">
+        <div class="life-stat-box">
+          <span id="stat-years" class="stat-num">0</span>
+          <small>YEARS</small>
+        </div>
+        <div class="life-stat-box">
+          <span id="stat-days" class="stat-num">0</span>
+          <small>DAYS</small>
+        </div>
+        <div class="life-stat-box">
+          <span id="stat-hours" class="stat-num">0</span>
+          <small>HOURS</small>
+        </div>
+        <div class="life-stat-box">
+          <span id="stat-minutes" class="stat-num">0</span>
+          <small>MINUTES</small>
+        </div>
+      </div>
+
+      <div class="cake-wrapper" id="cake-trigger" title="Tap cake or blow into mic!">
+        <div class="candles">
+          <div class="candle">
+            <span class="flame" id="flame-1"></span>
+            <span class="candle-num" id="age-digit-1">2</span>
+          </div>
+          <div class="candle">
+            <span class="flame" id="flame-2"></span>
+            <span class="candle-num" id="age-digit-2">0</span>
+          </div>
+        </div>
+        <div class="cake-top"></div>
+        <div class="cake-middle"></div>
+        <div class="cake-bottom"></div>
+        <div class="cake-plate"></div>
+      </div>
+
+      <p id="cake-instruction" class="hint-text">Tap the cake to blow the candles 🎂</p>
+      <div class="cake-btn-group">
+        <button id="blow-btn" class="secondary-btn">🎤 Blow with your breath</button>
+        <button id="relight-btn" class="secondary-btn hidden">🔥 Relight</button>
+      </div>
+
+      <p id="make-wish-text" class="make-wish-text hidden">Make a wish My Babyygirl bcz its ur birthday... 💕🎉</p>
+      <button id="to-stage-4" class="primary-btn hidden">Tap to See My Favorite Person ✨</button>
+    </div>
+  </section>
+
+  <!-- STAGE 4: Cute Memories Polaroid Carousel -->
+  <section id="stage-4" class="stage">
+    <div class="glass-card center-box">
+      <h2>My Favorite View ✨</h2>
+      <p class="subtitle">Tap card or arrows to flip through moments</p>
+
+      <div class="polaroid-stage">
+        <div class="polaroid-card" id="polaroid-card">
+          <div class="polaroid-img-wrap">
+            <img id="polaroid-img" src="" alt="Memory" />
+          </div>
+          <p id="polaroid-caption" class="polaroid-caption"></p>
+        </div>
+      </div>
+
+      <div class="carousel-controls">
+        <button id="prev-photo" class="nav-btn">← Prev</button>
+        <span id="photo-counter">1 / 4</span>
+        <button id="next-photo" class="nav-btn">Next →</button>
+      </div>
+
+      <button id="to-stage-5" class="primary-btn">Pop Your Wishes 🎈 →</button>
+    </div>
+  </section>
+
+<!-- STAGE 5: Pop the Wishes (3D Glossy Balloons) -->
+  <section id="stage-5" class="stage">
+    <div class="wishes-stage-container">
+      <h2 class="wishes-heading">Pop the Wishes 🎈</h2>
+      <p class="wishes-sub">Tap each balloon to reveal a little wish</p>
+
+      <div id="balloons-grid" class="glossy-balloons-layout"></div>
+
+      <div id="popped-counter-pill" class="popped-pill">Popped 0/6</div>
+      <p id="wish-display" class="revealed-wish-box"></p>
+
+      <button id="to-final-stage" class="gold-outline-btn hidden">Open Your Letter 💌</button>
+    </div>
+  </section>
+
+  <!-- STAGE 6: Scratch Card & Typewriter Love Letter -->
+  <section id="stage-6" class="stage">
+    <div class="glass-card center-box">
+      <h2>One Last Surprise for uu 💝</h2>
+      <p class="subtitle">Scratch the silver card below</p>
+
+      <div class="scratch-container" id="scratch-container">
+        <div class="scratch-secret">
+          <h3>Happy Birthday My Love!! ❤️</h3>
+          <p>My cuteipieee, My darlingg, and My whole heart.</p>
+        </div>
+        <canvas id="scratch-canvas" width="300" height="150"></canvas>
+      </div>
+
+      <div id="envelope-section" class="envelope-section hidden">
+        <div class="envelope" id="envelope">
+          <div class="envelope-flap"></div>
+          <div class="envelope-body">💌 Tap to Open Letter</div>
+        </div>
+
+        <div id="letter-paper" class="letter-paper hidden">
+          <p id="typewriter-text" class="handwritten-letter"></p>
+          <button id="replay-btn" class="secondary-btn" style="margin-top:16px;">Replay Experience ↻</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <canvas id="confetti-canvas"></canvas>
+  <script src="script.js"></script>
+</body>
+</html>
