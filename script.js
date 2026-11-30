@@ -12,43 +12,43 @@ const CONFIG = {
   memories: [
     {
       img: "images/photos1.jpeg",
-      caption: "The smile that makes my whole day brighter ☀️"
+      caption: "First, Meet my gorgeous lady when she was too innocient😁🧿"
     },
     {
       img: "images/photos2.jpeg",
-      caption: "Effortlessly gorgeous, every single time ✨"
+      caption: "How adorable we are together!!🫂"
     },
     {
       img: "images/photos3.jpeg",
-      caption: "My absolute favorite view in the entire world 🌸"
+      caption: "Now meet with this version of you💀"
     },
     {
       img: "images/photos4.jpeg",
-      caption: "Pure magic in human form 💖"
+      caption: "Such a Pure magic in human form 💖"
     },
     {
       img: "images/photos5.jpeg",
-      caption: "Can never get tired of looking at you 🥰"
+      caption: "Such a cute person naa!!!💋"
     },
     {
       img: "images/photos6.jpeg",
-      caption: "The cutest soul with the prettiest eyes 👀✨"
+      caption: "Can I be your sun here for a while 👀🌞"
     },
     {
       img: "images/photos7.jpeg",
-      caption: "Main character energy, always 👑"
+      caption: "Can never get tired of looking at you 🥰"
     },
     {
       img: "images/photos8.jpeg",
-      caption: "Every picture of you is a masterpiece 📸"
+      caption: "What's going through your mind??Is it about me!!🤭"
     },
     {
       img: "images/photos9.jpeg",
-      caption: "How is someone this pretty even real? 😍"
+      caption: "Such a absolute vieww.!!! Hainaaa😭🌷"
     },
     {
       img: "images/photos10.jpeg",
-      caption: "Happiest 19th Birthday to my favorite person 🎂❤️"
+      caption: "As always the Main character Energy👸🏻✨"
     }
   ],
 
