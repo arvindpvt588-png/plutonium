@@ -40,7 +40,7 @@ const CONFIG = {
     },
     {
       img: "images/photos8.jpeg",
-      caption: "What's going through your mind??Is it about me!!🤭"
+      caption: "What's going through your mind?? Is it about me!!🤭"
     },
     {
       img: "images/photos9.jpeg",
@@ -57,7 +57,7 @@ const CONFIG = {
     "I am the luckiest, because of you ❤️",
     "May all your biggest dreams come true ✨",
     "Thank you for making every day brighter ☀️",
-    "Forever my favorite person & best friend 🥰",
+    "Forever my favorite person 🥰",
     "Here's to a million more laughs together 🥂",
     "I love you more than words can ever say 💖"
   ],
