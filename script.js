@@ -339,7 +339,9 @@ function getExactLifeStats() {
   const totalMinutes = Math.floor(diffMs / (1000 * 60));
   const totalHours = Math.floor(diffMs / (1000 * 60 * 60));
   const totalDays = Math.floor(diffMs / (1000 * 60 * 60 * 24));
-  const years = Math.ceil(totalDays / 365.2425);
+
+  // Kal 12:00 AM par exact 19 dikhega (20 nahi hoga)
+  const years = Math.round(totalDays / 365.2425);
 
   return { years, totalDays, totalHours, totalMinutes };
 }
