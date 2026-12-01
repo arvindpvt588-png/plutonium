@@ -2,9 +2,9 @@
    SIRF YAHAN APNI DETAILS CHANGE KARO (Baaki neeche kuch mat chhedna)
    ========================================================================== */
 const CONFIG = {
-  girlfriendName: "Mansiii",          // Uska naam / nickname
+  girlfriendName: "Mansiii❤️",          // Uska naam / nickname
   birthDate: "2007-12-02T00:00:00",     // Uski Date of Birth: 02 Dec 2007
-  birthdayDate: "2026-11-30T00:00:00",  // Agle birthday ka countdown: 02 Dec 2026
+  birthdayDate: "2026-12-02T00:00:00",  // Agle birthday ka countdown: 02 Dec 2026
   secretPin: "0212",                    // 4-digit PIN lock code (02 Dec)
   pinHint: "Hint: Your special day (DDMM)",
 
